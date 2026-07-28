@@ -34,7 +34,7 @@ You can also find my papers on [my Google Scholar profile](https://scholar.googl
 
 - **Wang, Z.**, Qiao, X., Li, D.<sup>*</sup> and Tong, H. (2026). On robust inference for null recurrent time series, under revision for **_Econometric Theory_**.
 
-- Fang, Q., Qiao, X.<sup>*</sup> and **Wang, Z.**<sup>1</sup> (2026). Time series Gaussian chain graph models, under rejection and resubmission for **_Journal of the American Statistical Association_**. [[arXiv]](https://arxiv.org/abs/2604.07018)
+- Fang, Q., Qiao, X.<sup>*</sup> and **Wang, Z.**<sup>1</sup> (2026). Time series Gaussian chain graph models in high dimensions, under rejection and resubmission for **_Journal of the American Statistical Association_**. [[arXiv]](https://arxiv.org/abs/2604.07018)
 
 - Han, S., Li, Y.<sup>*</sup> and **Wang, Z.** (2026). Reframing regional governance for urban welfare growth: Evidence from the Greater Bay Area of China. _Submitted_. [[SSRN]](http://dx.doi.org/10.2139/ssrn.5405016)
 
@@ -45,3 +45,5 @@ You can also find my papers on [my Google Scholar profile](https://scholar.googl
 - Zhou, Y. Q., **Wang, Z.**<sup>1</sup>, Qiao, X. and Li, D. (2026+). Differentially private adaptive Neyman allocation for sequential experiments. _Manuscript_.
 
 - Li, D., Qiao, X., **Wang, Z.**<sup>1</sup> and Zhou, Y. (2026+). Confidence-driven sequential active inference with multi-LLM annotations. _Manuscript_.
+
+- Zhang, Y., **Wang, Z.**, Qiao, X. and Zhu, K. (2026+). Transfer learning for high-dimensional graphical models with time dependent data.
