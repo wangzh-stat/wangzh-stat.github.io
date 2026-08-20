@@ -46,4 +46,6 @@ You can also find my papers on [my Google Scholar profile](https://scholar.googl
 
 - Li, D., Qiao, X., **Wang, Z.**<sup>1</sup> and Zhou, Y. (2026+). Confidence-driven sequential active inference with multi-LLM annotations. _Manuscript_.
 
-- Zhang, Y., **Wang, Z.**, Qiao, X. and Zhu, K. (2026+). Transfer learning for high-dimensional graphical models with time dependent data. _Manuscript_.
+- Chen, C., **Wang, Z.**<sup>*</sup>, Qiao, X. and Li, D. (2026+). Designing experimental selection correction with multiple secondary outcomes. _Manuscript_.
+
+- Zhang, Y., **Wang, Z.**, Qiao, X. and Zhu, K. (2026+). Transfer learning for high-dimensional graphical models with temporally dependent data. _Manuscript_.
