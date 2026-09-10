@@ -9,7 +9,7 @@
 # Basic Site Settings
 locale                   : "en-US"
 # site_theme               : "default"
-title                    : "Zihan Wang / Homepage"
+title                    : "Zihan Wang"
 title_separator          : "-"
 name                     : &name "Zihan Wang"
 description              : &description "personal description"
@@ -23,8 +23,8 @@ repository               : "wangzh-stat/wangzh-stat.github.io"
 author:
   # Biographic information
   avatar           : "profile_new.png"
-  name             : "Zihan Wang / 王梓涵"
-  pronouns         : "he/him"
+  name             : "Zihan Wang | 王梓涵"
+  # pronouns         : "he/him"
   bio              : "Research Assistant Professor in Business Statistics"
   location         : "Hong Kong SAR"
   employer         : "HKUST Business School"
@@ -37,7 +37,7 @@ author:
   googlescholar    : "https://scholar.google.com/citations?user=W-gAOSoAAAAJ&hl=zh-CN"
   inspire-hep      : # URL
   impactstory      : # URL
-  orcid            : "https://orcid.org/my-orcid?orcid=0000-0003-4363-0312"
+  # orcid            : "https://orcid.org/my-orcid?orcid=0000-0003-4363-0312"
   semantic         : # URL
   pubmed           : # URL
   researchgate     : "https://www.researchgate.net/profile/Zihan-Wang-120?ev=hdr_xprf"
