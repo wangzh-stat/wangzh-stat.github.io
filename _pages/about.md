@@ -1,14 +1,12 @@
 ---
 permalink: /
-title: "About me"
-excerpt: "About me"
 author_profile: true
 redirect_from: 
   - /about/
   - /about.html
 ---
 
-Hi! I am a Research Assistant Professor in the [Department of Information Systems, Business Statistics and Operations Management](https://isom.hkust.edu.hk/) (ISOM) at Hong Kong University of Science and Technology, where I am fortunate to work with Prof. [Yingying Li](https://yyli.finstar.hk/) and Prof. [Xinghua Zheng](https://xhzheng.people.ust.hk/).
+Hi! I am a Research Assistant Professor in the [Department of Information Systems, Business Statistics and Operations Management](https://isom.hkust.edu.hk/) (ISOM) at Hong Kong University of Science and Technology, where I am fortunate to work with Prof. [Yingying Li](https://yyli.finstar.hk/) and Prof. [Xinghua Zheng](https://xhzheng.people.ust.hk/) within [FinStaR Lab](https://finstar.hk/).
 
 I obtained my Ph.D. degree in Statistics from the Department of Statistics and Data Science at Tsinghua University, fortunate to be advised by Prof. [Dong Li](https://www.stat.tsinghua.edu.cn/en/info/1023/1052.htm) and Prof. [Xinghao Qiao](https://www.hkubs.hku.hk/people/xinghao-qiao/) at the University of Hong Kong.
 I obtained my Bachelor's degree in Mathematics from the Department of Mathematical Sciences at Tsinghua University in 2021. From 2024 to 2025, I visited the Marshall School of Business at University of Southern California for one year, fortunate to be advised by Prof. [Yingying Fan](https://faculty.marshall.usc.edu/yingying-fan/).
