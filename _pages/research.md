@@ -14,7 +14,7 @@ You can also find my papers on [my Google Scholar profile](https://scholar.googl
 
 ### Statistical methodology
 
-- Chen, C., **Wang, Z.**<sup>1,*</sup>, Qiao, X. and Li, D. (2027). Designing experimental selection correction with multiple secondary outcomes. **The 15th International Conference on Learning Representations (ICLR 2027)**, accepted.[[OpenReview]](https://openreview.net/forum?id=YB3ZG2Ifpu) [[arXiv]](https://arxiv.org/abs/2612.29981) [[code]](https://github.com/xueyingtu666/EfficientESC)
+- Chen, C., **Wang, Z.**<sup>1,*</sup>, Qiao, X. and Li, D. (2027). Designing experimental selection correction with multiple secondary outcomes. **_The 15th International Conference on Learning Representations (ICLR 2027)_**, accepted. [[OpenReview]](https://openreview.net/forum?id=YB3ZG2Ifpu) [[arXiv]](https://arxiv.org/abs/2612.29981) [[code]](https://github.com/xueyingtu666/EfficientESC)
 
 - Qiao, X., **Wang, Z.**<sup>1,*</sup>, Yao, Q. and Zhang, B. (2026). Weight-calibrated estimation for factor models of high-dimensionsal time series.  **_Journal of the American Statistical Association_**, in press. [[journal]](https://doi.org/10.1080/01621459.2026.2681994) [[arXiv]](https://arxiv.org/abs/2505.01357) [[code]](https://github.com/wangzh-stat/WFactor)
 
@@ -30,22 +30,20 @@ You can also find my papers on [my Google Scholar profile](https://scholar.googl
 
 ## Working papers
 
-- Fan, Y.<sup>*</sup>, **Wang, Z.**<sup>1</sup> and Wei, W. (2026). SLOACI: Surrogate-leveraged online adaptive causal inference, under major revision for **_Journal of the American Statistical Association_**. [[arXiv]](https://arxiv.org/abs/2512.06872) 
+- Fan, Y.<sup>*</sup>, **Wang, Z.**<sup>1</sup> and Wei, W. (2027). SLOACI: Surrogate-leveraged online adaptive causal inference, under major revision for **_Journal of the American Statistical Association_**. [[arXiv]](https://arxiv.org/abs/2512.06872) 
 
-- **Wang, Z.**, Qiao, X., Li, D.<sup>*</sup> and Tong, H. (2026). On a new robust method of inference for general time series models, under major revision for **_Journal of Econometrics_**. [[arXiv]](https://arxiv.org/abs/2503.08655) [[code]](https://github.com/wangzh-stat/TSQMLE)
+- **Wang, Z.**, Qiao, X., Li, D.<sup>*</sup> and Tong, H. (2027). On a new robust method of inference for general time series models, under major revision for **_Journal of Econometrics_**. [[arXiv]](https://arxiv.org/abs/2503.08655) [[code]](https://github.com/wangzh-stat/TSQMLE)
 
-- **Wang, Z.**, Qiao, X., Li, D.<sup>*</sup> and Tong, H. (2026). On robust inference for null recurrent time series, under revision for **_Econometric Theory_**.
+- **Wang, Z.**, Qiao, X., Li, D.<sup>*</sup> and Tong, H. (2027). On robust inference for null recurrent time series, under revision for **_Econometric Theory_**.
 
-- Fang, Q., Qiao, X.<sup>*</sup> and **Wang, Z.**<sup>1</sup> (2026). Time series Gaussian chain graph models in high dimensions, under rejection and resubmission for **_Journal of the American Statistical Association_**. [[arXiv]](https://arxiv.org/abs/2604.07018)
+- Fang, Q., Qiao, X.<sup>*</sup> and **Wang, Z.**<sup>1</sup> (2027). Time series Gaussian chain graph models in high dimensions, under rejection and resubmission for **_Journal of the American Statistical Association_**. [[arXiv]](https://arxiv.org/abs/2604.07018)
 
-- Zhou, Y. Q., **Wang, Z.**<sup>1</sup>, Qiao, X. and Li, D. (2026+). Differentially private adaptive Neyman allocation for sequential experiments. _Manuscript_.
+- Zhou, Y. Q., **Wang, Z.**<sup>1</sup>, Qiao, X. and Li, D. (2027+). Differentially private adaptive Neyman allocation for sequential experiments. _Manuscript_.
 
-- Li, D., Qiao, X., **Wang, Z.**<sup>1</sup> and Zhou, Y. (2026+). Confidence-driven sequential active inference with multi-LLM annotations. _Manuscript_.
+- Li, D., Qiao, X., **Wang, Z.**<sup>1</sup> and Zhou, Y. (2027+). Confidence-driven sequential active inference with multi-LLM annotations. _Manuscript_.
 
-- Zhang, Y., **Wang, Z.**, Qiao, X. and Zhu, K. (2026+). Transfer learning for high-dimensional graphical models with temporally dependent data. _Manuscript_.
+- Zhang, Y., **Wang, Z.**, Qiao, X. and Zhu, K. (2027+). Transfer learning for high-dimensional graphical models with temporally dependent data. _Manuscript_.
 
-- Chen, C., Qiao, X. and **Wang, Z.**<sup>1</sup> (2026+). Inference for high-dimensional error-in-variables vector autoregression. _Manuscript_.
+- Chen, C., Qiao, X. and **Wang, Z.**<sup>1</sup> (2027+). Inference for high-dimensional error-in-variables vector autoregression. _Manuscript_.
 
-- **Wang, Z.**, Qiao, X. and Li, D. (2026+). Matrix functional factor models with partial observations. _Manuscript_.
-
-
+- **Wang, Z.**, Qiao, X. and Li, D. (2027+). Matrix functional factor models with partial observations. _Manuscript_.
