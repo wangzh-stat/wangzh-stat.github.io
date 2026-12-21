@@ -55,4 +55,4 @@ I have reviewed for:
 
 ## Contact
 
-Email: wangzihan [at] ust [dot] hk
+Email: wangzihan@ust.hk
