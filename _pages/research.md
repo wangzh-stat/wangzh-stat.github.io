@@ -46,8 +46,8 @@ You can also find my papers on [my Google Scholar profile](https://scholar.googl
 
 - Chen, C., Qiao, X. and **Wang, Z.**<sup>1</sup> (2027+). Inference for high-dimensional error-in-variables vector autoregression. _Manuscript_.
 
-- **Wang, Z.**, Qiao, X. and Li, D. (2027+). Matrix functional factor models with partial observations. _Manuscript_.
+- Du, C., **Wang, Z.**<sup>*</sup> and Qiao, X. (2027+). Optimal partial annotations for AI-assisted active inference with costly covariates and outcomes.
 
-- Du, C., **Wang, Z.**<sup>1</sup> and Qiao, X. (2027+). Optimal partial annotations for AI-assisted active inference with costly covariates and outcomes.
+- **Wang, Z.**, Qiao, X. and Li, D. (2027+). Matrix functional factor models with partial observations. _Manuscript_.
 
 
