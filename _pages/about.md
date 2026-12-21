@@ -14,9 +14,9 @@ I obtained my Bachelor's degree in Mathematics from the Department of Mathematic
 ## Research interests
 
 * Causal Inference and Experimental Design
-* LLMs in Business Applications
+* Statistical Foundations of LLMs
+* Financial Econometrics
 * Complex Time Series Analysis
-* High-Dimensional Statistics/Econometrics
 
 ## Education
 
@@ -28,6 +28,26 @@ I obtained my Bachelor's degree in Mathematics from the Department of Mathematic
 * 2025/10 - 2025/12:  Research Assistant, [Faculty of Business and Economics](https://www.hkubs.hku.hk/), The University of Hong Kong, Hong Kong SAR.
 * 2024/10 - 2025/09:  Visiting Scholar, [Marshall School of Business](https://www.marshall.usc.edu/), University of Southern California, Los Angeles, USA.
 * 2023/10 - 2023/12:  Visiting Scholar, [Department of Statistics](https://www.lse.ac.uk/statistics), London School of Economics and Political Science, London, U.K.
+
+## Professional service
+
+I have reviewed for:
+
+- Journal of the American Statistical Association
+
+- Management Science
+
+- Operations Research
+
+- Journal of Machine Learning Research
+
+- Journal of Business & Economic Statistics
+
+- Econometric Theory
+
+- Statistical Learning and Data Science
+
+- ICLR
 
 ## Contact
 
